@@ -30,7 +30,7 @@ export default function Login() {
       setMsg("Login Successful");
       //Redirect to Home Page after 1 second
       setTimeout(()=>{
-        navigate("/AddFriend");
+        navigate("/AddExpense");
       },1000);
     } catch(err){
       setMsg(err.response?.data?.message || "An error occurred" );
